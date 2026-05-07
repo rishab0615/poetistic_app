@@ -25,15 +25,12 @@ This project was built to demonstrate the ability to:
 https://drive.google.com/file/d/1sMwLh6wrS8Gt9oCy3zPLHz1Mw0w9cCgb/view?usp=sharing
 
 ## 📸 Screenshots
+<p align="center">
+  <img src="assets/screenshots/hero_section.png" width="250"/>
+  <img src="assets/screenshots/poems_view.png" width="250"/>
+  <img src="assets/screenshots/poem_detail.png" width="250"/>
+</p>
 
-### Hero Section
-![Hero](assets/screenshots/hero_section.png)
-
-### Poems Feed
-![Feed](assets/screenshots/poems_view.png)
-
-### Poem Detail
-![Detail](assets/screenshots/poem_detail.png)
 
 
 Built with focus on clean design, performance, and real-world usability.
